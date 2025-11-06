@@ -1,0 +1,1999 @@
+1. Item lookup by numeric code input.
+
+2. Quantity input per scanned/typed item.
+
+3. Discount percentage per item.
+
+4. Per-item 5% tax calculation toggle.
+
+5. Tax-free toggle in add-item form.
+
+6. “Done” adds item to order list.
+
+7. Scrollable order list for long orders.
+
+8. Complete Order button to finish sale.
+
+9. Downloadable receipt (PDF or text).
+
+10. Download receipt auto-named with date/time.
+
+11. Local save of receipts in browser history.
+
+12. Export all receipts as CSV.
+
+13. Import products via CSV upload.
+
+14. Export products list as CSV.
+
+15. Customer list stored locally.
+
+16. Add new customer button/form.
+
+17. Delete customer button with confirm.
+
+18. Edit customer details inline.
+
+19. Customer balance (savings) field.
+
+20. Automatically add 5% to customer balance.
+
+21. Balance usage field (subtract from order).
+
+22. Split payment: cash + balance + card.
+
+23. Card payment option with 4-digit PIN.
+
+24. Simulated card balance stored locally.
+
+25. Deduct card payment from card balance.
+
+26. Cash payment input and change calculation.
+
+27. Show change amount clearly on screen.
+
+28. Per-item subtotal calculation (qty×price).
+
+29. Per-item tax amount display.
+
+30. Order subtotal (before tax).
+
+31. Order tax total (sum of taxed items).
+
+32. Order grand total (subtotal + tax − discounts).
+
+33. Visual indicator for tax-free items in order.
+
+34. Item out-of-stock prevention on add.
+
+35. Low-stock warning badge on item list.
+
+36. Stock quantity field when adding an item.
+
+37. Auto-decrease stock when sale completed.
+
+38. Manual stock adjustment form.
+
+39. Stock history log for each item.
+
+40. Undo last item added to the order.
+
+41. Remove item from current order.
+
+42. Edit quantity for items in order.
+
+43. Edit discount for items already in order.
+
+44. Show percent discount and value saved.
+
+45. Auto-calc unit price after discount.
+
+46. Show price per unit with tax included.
+
+47. Toggle show prices tax-inclusive / exclusive.
+
+48. Floating “Item List” management button.
+
+49. Item add form (name, code, price, stock).
+
+50. Item edit modal with validations.
+
+51. Delete item with archive option.
+
+52. Archived items list for restore.
+
+53. Item categories (food, drinks, misc).
+
+54. Filter items by category.
+
+55. Search bar for item name/code.
+
+56. Autocomplete suggestions while typing.
+
+57. Quick-add buttons for top items.
+
+58. Pin favorite items to top of list.
+
+59. Save frequent discounts as presets.
+
+60. Apply saved discount preset with one click.
+
+61. Combo builder for bundled products.
+
+62. Combo discount automatic calculation.
+
+63. Buy X get Y free logic.
+
+64. Bulk pricing (price tiers by qty).
+
+65. Price override with admin PIN.
+
+66. Cost price input for profit calc.
+
+67. Show profit per item (sell − cost).
+
+68. Show total profit per order.
+
+69. Daily profit summary stored locally.
+
+70. Export profit reports as CSV.
+
+71. Daily sales summary dashboard.
+
+72. Weekly sales chart (simple JS chart).
+
+73. Monthly sales summary download.
+
+74. Top-selling items list.
+
+75. Slow-moving items report.
+
+76. Best customers by spend report.
+
+77. Transaction search by date/customer/item.
+
+78. View single transaction details.
+
+79. Reprint / re-download past receipt.
+
+80. Duplicate past order into new order.
+
+81. Hold (park) order feature to resume later.
+
+82. Multiple held orders management.
+
+83. Hold order with customer link.
+
+84. Assign order to cashier ID.
+
+85. Cashier login simulation (local).
+
+86. Admin login with extra permissions.
+
+87. Role-based button visibility.
+
+88. PIN-protect sensitive actions (delete, export).
+
+89. Idle auto-lock screen after inactivity.
+
+90. Lock requires admin PIN to unlock.
+
+91. Simple on-screen numeric keypad for tablets.
+
+92. Keyboard shortcuts for fast checkout.
+
+93. Enter key confirms code input.
+
+94. Tab navigates between fields.
+
+95. Visual feedback on button press (animation).
+
+96. Sound effect toggle for actions.
+
+97. Toast notifications for success/errors.
+
+98. Notifications auto-dismiss after 3 seconds.
+
+99. Persistent notification log.
+
+100. In-app help / quick tips modal.
+
+101. Tutorial overlay for first-time users.
+
+102. Hide advanced fields in “simple mode.”
+
+103. Simple mode for quick cashier use.
+
+104. Print-friendly receipt layout.
+
+105. Configure receipt header/logo (upload image).
+
+106. Configure receipt footer message.
+
+107. Show store address & phone on receipt.
+
+108. Include cashier name on receipt.
+
+109. Show transaction ID on receipt.
+
+110. Receipt timestamp with timezone.
+
+111. Auto-save receipt to browser folder list.
+
+112. Download receipts as PDF via client script.
+
+113. Download multiple receipts as ZIP.
+
+114. Export daily receipts as one CSV.
+
+115. Receipt template editor (basic).
+
+116. Receipt preview before download.
+
+117. Re-send downloaded receipt instruction text.
+
+118. “Print” button using browser print dialog.
+
+119. Option to remove images from receipt.
+
+120. Compact receipt layout for small printers.
+
+121. Detailed receipt layout for customers.
+
+122. Option to include tax breakdown per receipt.
+
+123. Show savings earned that transaction on receipt.
+
+124. Add custom note per receipt (manual).
+
+125. Mark receipt as refunded in history.
+
+126. Tag receipts (e.g., delivery, walk-in).
+
+127. Filter receipts by tag.
+
+128. Batch export receipts by date range.
+
+129. Auto-archive receipts older than X days.
+
+130. Restore archived receipts.
+
+131. Receipt numbering scheme customization.
+
+132. Show subtotal, tax, discounts in clear rows.
+
+133. Option to round final total display.
+
+134. Currency symbol selection (AED, $, €).
+
+135. Decimal precision setting (2 digits).
+
+136. VAT/TAX rate configurable in settings.
+
+137. Toggle tax on/off globally.
+
+138. Per-item tax rate override.
+
+139. Tax report by date range.
+
+140. Tax collected summary exportable.
+
+141. Visual tax breakdown chart.
+
+142. Tax-exempt customer marker (if needed).
+
+143. Loyalty tier benefits displayed on receipt.
+
+144. Coupon code usage displayed per receipt.
+
+145. Show payment method on receipt.
+
+146. Show partial payments on receipt.
+
+147. Record internal notes per receipt.
+
+148. Protect receipts from accidental deletion.
+
+149. Quick-print last receipt button.
+
+150. Receipt signature placeholder for manual signature.
+
+151. Customer registration modal with fields.
+
+152. Customer phone number field (optional).
+
+153. Customer email field (optional).
+
+154. Customer birthday field (optional).
+
+155. Customer notes (allergies, preferences).
+
+156. Customer purchase history view.
+
+157. Sort customers by total spent.
+
+158. Search customers by name.
+
+159. Filter customers by loyalty tier.
+
+160. Tag customers (VIP, staff, etc.).
+
+161. Manual adjustment to customer balance.
+
+162. Set customer-specific discount percentage.
+
+163. Loyalty points display on checkout.
+
+164. Show loyalty earned this order.
+
+165. Loyalty redemption interface (checkbox).
+
+166. Auto-apply points to order when selected.
+
+167. Minimum points required for redemption table.
+
+168. Loyalty level thresholds in settings.
+
+169. Upgrade customer tier manually.
+
+170. Downgrade customer tier manually.
+
+171. Show next-tier requirement progress bar.
+
+172. Store customer consent for marketing (checkbox).
+
+173. Add reference ID to customer record.
+
+174. Merge duplicate customer records.
+
+175. Export customer list as CSV.
+
+176. Import customer list from CSV.
+
+177. Customer tags filter on POS.
+
+178. Quick-add customer from checkout screen.
+
+179. Show customer balance before finalizing sale.
+
+180. Lock customer account with reason.
+
+181. Delete customer after admin PIN confirm.
+
+182. Show loyalty history per customer.
+
+183. Mark customer as inactive.
+
+184. Re-activate customer account.
+
+185. Customer summary card on checkout screen.
+
+186. Show top items purchased by customer.
+
+187. Filter receipts by customer.
+
+188. Favorite items per customer quick list.
+
+189. Birthday discount auto-suggestion at checkout.
+
+190. Customer notes reminder popup at checkout.
+
+191. Customer referral code field.
+
+192. Track referral rewards in balance.
+
+193. Show last visit date for each customer.
+
+194. Show lifetime spend on customer profile.
+
+195. Tag customers with custom labels.
+
+196. Show customer’s pending refunds.
+
+197. Import customers from plain JSON file.
+
+198. Export customer ledger per customer.
+
+199. Customer opt-in flag for SMS (manual).
+
+200. Customer opt-in flag for email (manual).
+
+201. Item images upload & thumbnail display.
+
+202. Product description field for items.
+
+203. Product SKU and barcode text field.
+
+204. Multiple price tiers per item.
+
+205. Size/color/variant options per product.
+
+206. Variant stock tracking per variant.
+
+207. Supplier name attached to item.
+
+208. Supplier contact note field.
+
+209. Purchase price history tracker.
+
+210. Last restocked date display.
+
+211. Suggested reorder quantity based on sales.
+
+212. Minimum stock threshold per item.
+
+213. Auto-flag items below threshold.
+
+214. Out-of-stock flag visible in management.
+
+215. Restock form to increase stock quickly.
+
+216. Bulk stock adjust via CSV.
+
+217. Stocktake (count) mode to reconcile stock.
+
+218. Show discrepancy between expected and counted stock.
+
+219. Stock history export for audits.
+
+220. Mark items as discontinued.
+
+221. Replace discontinued items with new SKU.
+
+222. Tag seasonal items for easy filter.
+
+223. Set start/end availability dates for items.
+
+224. Set time-based availability (morning-only items).
+
+225. Per-item reorder point calculation.
+
+226. Multi-supplier price comparison note.
+
+227. Supplier order template generator (CSV).
+
+228. Auto-calculated inventory value (stock × cost).
+
+229. Inventory valuation export.
+
+230. Product cost change log.
+
+231. Item barcode printable label generator (client-side).
+
+232. Print price tags as CSV for label printing.
+
+233. Quick copy of item code to clipboard.
+
+234. Batch create items from template.
+
+235. Bulk-edit prices interface.
+
+236. Increase/decrease prices by percent for promotions.
+
+237. Flag items for clearance sale.
+
+238. Clear stock reservation when order canceled.
+
+239. Reserve stock when an order is created (option).
+
+240. Show reserved quantity per item.
+
+241. Multi-location stock field (local stores).
+
+242. Transfer stock between locations (local only).
+
+243. Track stock-in-transit status.
+
+244. Serial number/lot number field for tracked items.
+
+245. Expiry date field for perishable items.
+
+246. Auto-report items expiring within X days.
+
+247. Discount near-expiry items automatically.
+
+248. Purchase order draft generator (downloadable).
+
+249. Supplier invoice upload as attachment (local).
+
+250. Supplier payment log field.
+
+251. Order tagging (delivery, pickup, gift).
+
+252. Order notes visible to cashier.
+
+253. Order time estimate display.
+
+254. Pickup-ready checkbox in order.
+
+255. Order status flow (pending → complete → returned).
+
+256. Filter orders by status.
+
+257. Bulk complete selected orders.
+
+258. Bulk refund selected orders.
+
+259. Partial refund support per order.
+
+260. Return reason field in refund.
+
+261. Return restock checkbox to add back stock.
+
+262. Print return receipt variant.
+
+263. Re-open a completed order for editing (admin only).
+
+264. Order timeline with actions logged.
+
+265. Show items ordered most in hour segments.
+
+266. Quick search orders by transaction ID.
+
+267. Group orders by shift/cashier.
+
+268. Export selected orders to CSV.
+
+269. Email-ready order summary file (download).
+
+270. Generate invoice-like download (PDF) for each order.
+
+271. Download order JSON for backup.
+
+272. Batch download orders as one file.
+
+273. Order import from CSV to replicate past days.
+
+274. Attach image proof to an order (local).
+
+275. Flag orders for review (admin).
+
+276. Order priority flagging.
+
+277. Order print queue for kitchen/packing (local).
+
+278. Kitchen/packing notes visible in printout.
+
+279. Order transfer between cashiers.
+
+280. Order split (divide items into two receipts).
+
+281. Split bill for group payments.
+
+282. Create recurring orders template (for subscriptions).
+
+283. Create subscription orders with schedule.
+
+284. View next scheduled subscription orders.
+
+285. Cancel scheduled orders feature.
+
+286. Suspend customer recurring orders.
+
+287. Show revenue from recurring orders.
+
+288. Order CSV template to upload recurring orders.
+
+289. Bulk tag orders for promotions.
+
+290. Flag high-risk orders for review.
+
+291. Order-level coupon application.
+
+292. Track coupon usage per order.
+
+293. Show coupon history per customer.
+
+294. Order value threshold alerts (e.g., > X).
+
+295. Lock order totals after X confirmation.
+
+296. Order printing options: kitchen vs customer.
+
+297. Order discount authorization by admin PIN.
+
+298. Order time-of-day grouping reports.
+
+299. View orders by payment method.
+
+300. Show orders with negative profit.
+
+301. Payment method configuration page.
+
+302. Accept cash payments and record tendered.
+
+303. Accept simulated card payments stored local.
+
+304. Card PIN entry mask on-screen.
+
+305. Save last 4 digits for card record (local).
+
+306. Card balance top-up interface (sell credit).
+
+307. Allow prepaid card purchases (store credit).
+
+308. Show available card balance at checkout.
+
+309. Block card payment if insufficient balance.
+
+310. Transaction fee field (optional).
+
+311. Manual tip amount input on payment page.
+
+312. Tip percent presets (5%, 10%, 15%).
+
+313. Save transaction fee for reporting.
+
+314. Offline cash drawer tally mode.
+
+315. Cash drawer open/close log (local).
+
+316. End-of-shift cash reconciliation form.
+
+317. Show expected vs actual cash drawer amount.
+
+318. Record cash adjustments manually.
+
+319. Mark payment as refunded and track.
+
+320. Flag suspicious card attempts (admin review).
+
+321. Allow payment polishing (edit amount pre-confirm).
+
+322. Save common payment notes per method.
+
+323. Payment method reorder (UI customization).
+
+324. Partial authorization simulation for card payments.
+
+325. Payment search and filter in history.
+
+326. Link receipt to payment reference.
+
+327. View payment breakdown on order detail.
+
+328. Payment export by type (cash/card).
+
+329. Payment reconciliation summary for shift.
+
+330. Show last N transactions on dashboard.
+
+331. Cashier settlement report generation.
+
+332. Payment method default selection (configurable).
+
+333. Auto-record cash change given in log.
+
+334. Print payment summary for shift.
+
+335. Payment quick-pay buttons for fixed amounts.
+
+336. Show currency conversion note if multi-currency.
+
+337. Payment adjustment require admin PIN.
+
+338. Save payment terminal info (local note).
+
+339. Payment method icons for quick recognition.
+
+340. Display “Paid” badge on completed orders.
+
+341. Record cashier who processed payment.
+
+342. Payment retry for failed transactions (simulation).
+
+343. Label payments with custom tags.
+
+344. Add manual external payment reference number.
+
+345. Export payment ledger for accountant.
+
+346. Payment refunds reason selection.
+
+347. Batch mark payments as reconciled.
+
+348. Payment aging report (unsettled payments).
+
+349. Show average payment amount per customer.
+
+350. Payment method performance chart.
+
+351. Clean responsive layout for tablet.
+
+352. Large UI buttons for touch screens.
+
+353. Collapsible side panels for small screens.
+
+354. Mobile-first layout for phone POS.
+
+355. Card-style product tiles for catalog view.
+
+356. Dense list mode for power users.
+
+357. Spacious mode for new staff.
+
+358. High-contrast theme for visibility.
+
+359. Adjustable font size in settings.
+
+360. Button color customizer for brand.
+
+361. Accent color presets.
+
+362. Add your shop logo to header.
+
+363. Customizable homepage greeting text.
+
+364. Show clock and shop open status.
+
+365. Toggle animations on/off for speed.
+
+366. Accessibility labels for screen readers.
+
+367. Large numeric keypad option.
+
+368. Keyboard-only navigation mode.
+
+369. Show tooltips on hover for desktop.
+
+370. Gesture-friendly controls for tablets.
+
+371. Quick-access toolbar with pinned actions.
+
+372. Full-screen mode toggle for kiosk.
+
+373. Drag and drop reorder of quick buttons.
+
+374. Compact receipt preview overlay.
+
+375. Sticky totals bar that always shows totals.
+
+376. Floating action button for new order.
+
+377. Contextual help buttons next to complex fields.
+
+378. Color-coded order items (discounted, taxed, free).
+
+379. Animated success tick on complete order.
+
+380. Soft sound on order complete with mute.
+
+381. Slide-out drawer for order history.
+
+382. Collapsible categories for item browsing.
+
+383. High-density grid view for many items.
+
+384. Use icons for common actions.
+
+385. Collapse left management panel when not needed.
+
+386. Pin frequently used reports to dashboard.
+
+387. Show sales KPI badges on dashboard.
+
+388. Customizable dashboard widget layout.
+
+389. Compact mode for low-res displays.
+
+390. Unified search at top for everything.
+
+391. Dark mode schedule by time.
+
+392. Theme import/export as JSON.
+
+393. Save user display preferences per cashier.
+
+394. Print-friendly UI styles toggle.
+
+395. Onboarding checklist visible in header.
+
+396. Show keyboard shortcut cheat-sheet popover.
+
+397. Quick-switch between held orders.
+
+398. Preview before applying large discounts.
+
+399. Visual confirmation modal before delete.
+
+400. Responsive dialogs for mobile use.
+
+401. Settings export/import (backup).
+
+402. LocalStorage, IndexedDB backup switch.
+
+403. Auto daily backup to browser storage.
+
+404. Manual export of full DB JSON.
+
+405. Import DB JSON to restore state.
+
+406. Versioned backups with timestamps.
+
+407. Keep last N backups configurable.
+
+408. Alert if backup failed (local check).
+
+409. Warn before clearing all data.
+
+410. Reset shop settings to defaults.
+
+411. Change app language pack (local).
+
+412. Timezone adjustment in settings.
+
+413. Set business hours in settings.
+
+414. Configure tax rates per region.
+
+415. Configure currency and decimals.
+
+416. Set default discounts and coupons.
+
+417. Configure loyalty % and rules.
+
+418. Configure combo rules and bundles.
+
+419. Configure stock thresholds and reminders.
+
+420. Configure receipt templates.
+
+421. Admin-only advanced settings lock.
+
+422. Localhost debug mode for dev.
+
+423. Safe mode that disables complex features.
+
+424. Enable/disable tutorial popups.
+
+425. Toggle sounds globally.
+
+426. Clear only receipts (keep products).
+
+427. Clear only customers (keep products).
+
+428. Migrate product codes via CSV mapping.
+
+429. Bulk enable/disable items.
+
+430. Toggle auto-save on/off.
+
+431. Test data generator for demo mode.
+
+432. Demo mode resets on refresh.
+
+433. Enable experimental features toggle.
+
+434. Show console logs in UI (dev).
+
+435. Debug export for developer troubleshooting.
+
+436. Settings change history log.
+
+437. Multi-user preference export.
+
+438. Password-protect settings export files.
+
+439. Auto-update notifier (local check).
+
+440. Environment info panel (version, storage used).
+
+441. GDPR-like data deletion tool (manual).
+
+442. Configurable idle timeout length.
+
+443. Auto-clear old notifications setting.
+
+444. Backup file naming convention option.
+
+445. Local backup encryption toggle (simple).
+
+446. Sales trend projection algorithm (local).
+
+447. Show forecasted demand for top items.
+
+448. Compare sales by week-over-week percent.
+
+449. Monthly growth percentage badge.
+
+450. Item basket analysis (frequent combos).
+
+451. Show margin by category for decisions.
+
+452. Show daily average order value.
+
+453. Show repeat customer rate.
+
+454. Show average items per order.
+
+455. Low margin item alert.
+
+456. Show contribution to revenue by category.
+
+457. Visual heatmap of busiest hours.
+
+458. Top X customers by spending.
+
+459. Show percent of sales by payment method.
+
+460. Show average time per transaction.
+
+461. Show refunds as percent of sales.
+
+462. Item sell-through rate over period.
+
+463. Inventory turnover ratio calculation.
+
+464. Simple KPI dashboard export.
+
+465. Download charts as PNG (client-side).
+
+466. Trending keywords from item searches.
+
+467. Correlate promos to sales uplift locally.
+
+468. Predict stockouts based on trend.
+
+469. Show items recommended for promotion.
+
+470. Profit margin alert when below threshold.
+
+471. Show projected revenue for next 7 days.
+
+472. Compare two date ranges side by side.
+
+473. Highlight week-over-week top movers.
+
+474. Export analytics snapshot as JSON.
+
+475. Snapshot compare feature for owners.
+
+476. Simple pivot-like table for sales.
+
+477. Chart drill-down to item-level from dashboard.
+
+478. Dashboard widget for pending orders.
+
+479. Widget for today’s gross sales.
+
+480. Widget for cash-in-drawer estimation.
+
+481. Widget for best-selling category today.
+
+482. Save dashboard views as presets.
+
+483. Scheduled local analytics export.
+
+484. Set sales targets and show progress bar.
+
+485. Alerts when sales target hit.
+
+486. Save notes against analytics snapshots.
+
+487. Annotate peaks with causes manually.
+
+488. Store owner summary email text download.
+
+489. Visual compare of promotional vs non-promotional sales.
+
+490. Show top-selling combos heatmap.
+
+491. Show seasonal item performance table.
+
+492. Simple LTV (lifetime value) estimate per customer.
+
+493. Show churn rate for customers (local calc).
+
+494. Export top products list for reorder.
+
+495. Alert when margin shrinks due to cost changes.
+
+496. Show suggested price increase for low-margin items.
+
+497. Forecast reorder dates per supplier.
+
+498. Show supplier cost trends if entered.
+
+499. Link supplier to item performance analytics.
+
+500. Local help text for each analytic metric.
+
+501. Create staff accounts with names.
+
+502. Staff PIN creation per user.
+
+503. Limit staff permissions per role.
+
+504. Staff login session tracking.
+
+505. Track sales per staff member.
+
+506. Show leaderboard of staff sales.
+
+507. Shift start/stop logging per staff.
+
+508. Shift-specific totals export.
+
+509. Staff commission calculation (configurable).
+
+510. Show staff commission per sale.
+
+511. Staff activity log export.
+
+512. Disable staff account temporarily.
+
+513. Assign staff to branch (local multi-branch).
+
+514. Staff note field for manager.
+
+515. Require manager approval for refunds.
+
+516. Require manager PIN for discounts above X%.
+
+517. Reset staff PIN (admin only).
+
+518. Two-person approval for sensitive actions.
+
+519. Staff training mode with limits.
+
+520. Staff performance report generation.
+
+521. Staff schedule notes in POS (manual).
+
+522. Assign held orders to staff members.
+
+523. Staff-specific quick buttons.
+
+524. Staff onboarding checklist in UI.
+
+525. Staff password complexity suggestion (PIN).
+
+526. Show staff current tasks list.
+
+527. Staff ability to clock in/out (local).
+
+528. Show staff hours summary for payroll export.
+
+529. Staff role-based UI themes (optional).
+
+530. Staff activity heatmap per hour.
+
+531. Staff alerts for pending actions.
+
+532. Flag staff for review if many overrides.
+
+533. Staff auto-logout after shift end.
+
+534. Staff notes on receipts for traceability.
+
+535. Hide certain items for specific staff roles.
+
+536. Staff can request stock restock (local note).
+
+537. Staff transaction approval queue for manager.
+
+538. Export staff sales with timestamps.
+
+539. Staff permissions test page for admin.
+
+540. Staff onboarding quiz tracking (simple).
+
+541. Staff performance badges for motivation.
+
+542. Staff contact info stored locally.
+
+543. Staff quick message board (internal).
+
+544. Staff-only help section.
+
+545. Custom combo creation with UI.
+
+546. Show combo savings per bundle.
+
+547. Combo expiry date support.
+
+548. Combo promo code association.
+
+549. Autocreate popular combos from frequent buys.
+
+550. Set combo max redemptions daily.
+
+551. Create time-limited combos (happy hour).
+
+552. Combo ingredient stock deduction mapping.
+
+553. Combo modifier fields (choices inside combo).
+
+554. Discount apply order priority settings.
+
+555. Exclude combos from other coupons option.
+
+556. Bulk-create combos via CSV.
+
+557. Combo visibility toggle in POS.
+
+558. Combo quick-add tile on checkout.
+
+559. Limit combos per customer per day.
+
+560. Combo popularity metric in analytics.
+
+561. Combo reorder suggestions for suppliers.
+
+562. Combo transaction history filter.
+
+563. Auto-disable combos when parts out of stock.
+
+564. Combo reprice by admin quickly.
+
+565. Combo SKU generation automatic.
+
+566. Bundle packing note for each combo print.
+
+567. Upsell combos when single item added.
+
+568. Combo substitute rules (if variant unavailable).
+
+569. Combo auto-apply with coupon if criteria met.
+
+570. Set combo min/max quantities per order.
+
+571. Customer wishlist creation at POS.
+
+572. Save wishlist as CSV for marketing.
+
+573. Customers can request stock alerts on wishlist.
+
+574. Wishlist convert-to-order quick action.
+
+575. Wishlist per-customer note field.
+
+576. Public “wish list” printable for staff.
+
+577. Move wishlist items to held order.
+
+578. Wishlist analytics (most wished).
+
+579. Export wishlists for special orders.
+
+580. Wishlist price-change notification (manual).
+
+581. Wishlist gift registry mode for events.
+
+582. Wishlist share code (manual copy).
+
+583. Wishlist priority flag for quick restock.
+
+584. Wishlist auto-suggest similar items.
+
+585. Wishlist combined view for family accounts.
+
+586. Wishlist historical trend per customer.
+
+587. Wishlist conversion ratio report.
+
+588. Convert wishlist to recurring order template.
+
+589. Bulk update wishlist items when SKU changes.
+
+590. Wishlist duplicate detection.
+
+591. Simple CMS for promotional banners.
+
+592. Schedule banner display dates.
+
+593. Show banner on checkout screen.
+
+594. Banner click leads to promotion detail modal.
+
+595. Banner preset templates.
+
+596. Local image assets manager for banners.
+
+597. A/B test banners locally by date.
+
+598. Banner analytics: clicks vs conversions.
+
+599. Multi-banner carousel on home screen.
+
+600. Quick-disable banner toggle.
+
+601. Automated restock suggestion email (download file).
+
+602. Create supplier order CSV automatically.
+
+603. Supplier order PDF preview for download.
+
+604. Supplier order history stored locally.
+
+605. Mark supplier orders as received in stock.
+
+606. Supplier contact notes per supplier record.
+
+607. Supplier price change input and history.
+
+608. Compare supplier prices by date.
+
+609. Supplier preferred flag for reorder.
+
+610. Supplier SKU mapping for easy import.
+
+611. Supplier lead-time field to estimate reorder date.
+
+612. Auto-calc reorder date from lead-time and sales rate.
+
+613. Supplier performance notes (manual).
+
+614. Supplier payment term field (manual).
+
+615. Supplier PO number generator for downloads.
+
+616. Supplier invoice download attach to PO.
+
+617. Supplier stock arrival checklist (local).
+
+618. Supplier returns ledger for faulty stock.
+
+619. Supplier item cost sync (manual import).
+
+620. Supplier order packing slip generator.
+
+621. Returns dashboard with reason stats.
+
+622. Return policy text configurable.
+
+623. Return approval workflow (admin required).
+
+624. Partial price adjustment on returns.
+
+625. Adjust points/balance on refunds automatically.
+
+626. Mark returned item condition (resell/damage).
+
+627. Return restock vs disposal choice.
+
+628. Generate return report by period.
+
+629. Attach return image evidence (local).
+
+630. Auto-calc refund amount including tax adjustments.
+
+631. Return transaction ID linkage.
+
+632. Show returns rate by product.
+
+633. Block returns after X days flag.
+
+634. Require receipt number for return processing.
+
+635. Return reason categories for analytics.
+
+636. Quick-accept common return reasons with presets.
+
+637. Track returned serial numbers for warranty.
+
+638. Store return approvals history.
+
+639. Return stock quarantine flag.
+
+640. Generate return label as print file (local).
+
+641. Loyalty points detailed ledger per customer.
+
+642. Points earn rate configurable per item/category.
+
+643. Points expiry policy configurable.
+
+644. Points transfer between customers (admin).
+
+645. Points conversion rate to money setting.
+
+646. Points spend minimum per order.
+
+647. Show pending points to be earned (if delayed).
+
+648. Points earned preview in checkout.
+
+649. Points auto-applied checkbox in checkout.
+
+650. Points manual override require PIN.
+
+651. Points cap per order for fairness.
+
+652. Points bonus campaigns configurable.
+
+653. Points for non-purchase actions (referral).
+
+654. Points redemption exclusion list (certain items).
+
+655. Points rollover option for membership tiers.
+
+656. Points & cash combined payment simulation.
+
+657. Loyalty program summary export.
+
+658. Loyalty tier expiration logic.
+
+659. Loyalty tier auto-upgrade on threshold.
+
+660. Loyalty customer welcome note on first purchase.
+
+661. Simple promotional coupon management.
+
+662. Coupon code generator (client-side).
+
+663. Coupon usage limit per customer.
+
+664. Coupon start/end dates.
+
+665. Coupon min order value requirement.
+
+666. Coupon item/category inclusion list.
+
+667. Coupon item/category exclusion list.
+
+668. Single-use vs multi-use coupon config.
+
+669. Coupon redemption count per period.
+
+670. Coupon stack rules (combining logic).
+
+671. Coupon analytics (redemptions, uplift).
+
+672. Apply coupon at checkout with validation.
+
+673. Show coupon discount breakdown on receipt.
+
+674. Auto-apply coupon if criteria met (optional).
+
+675. Coupon import via CSV for bulk codes.
+
+676. Coupon export for reporting.
+
+677. Temporary promotional coupons for staff demo.
+
+678. Coupon preview on customer profile.
+
+679. Coupon badge display on item list.
+
+680. Coupon disable quickly from settings.
+
+681. Simple multi-currency display toggle.
+
+682. Set base currency for reporting.
+
+683. Configure exchange rates manually.
+
+684. Show converted prices on checkout (informational).
+
+685. Allow tender in alternate currency (manual).
+
+686. Record alternate currency amounts in logs.
+
+687. Export multi-currency transaction report.
+
+688. Round conversion options per currency.
+
+689. Display currency symbol per receipt.
+
+690. Price adjustment by currency-specific rounding.
+
+691. Currency switch per cashier preference.
+
+692. Currency label on all totals.
+
+693. Store prices in base currency, display in others.
+
+694. Currency format per locale (decimal comma).
+
+695. Multi-currency profit calculation note.
+
+696. Multi-currency filter for analytics.
+
+697. Save common foreign tender amounts for quick access.
+
+698. Show exchange rate used on receipt.
+
+699. Alternate tender change calculation in base currency.
+
+700. Currency conversion history log (manual entries).
+
+701. Scheduled promotions list with calendar view.
+
+702. One-click enable/disable scheduled promo.
+
+703. Bulk schedule recurring weekly promos.
+
+704. Promo conflict detection notification.
+
+705. Promo overlap priority rules.
+
+706. Promo preview for selected dates.
+
+707. Promo analytics after run (uplift).
+
+708. Promo rollback option (if needed).
+
+709. Promo apply to selected categories only.
+
+710. Promo adjust price by percent or fixed amount.
+
+711. Promo min/max redemptions daily.
+
+712. Promo targeted to loyalty tiers.
+
+713. Promo coupon vs automatic promo logic.
+
+714. Promo start/end timezone settings.
+
+715. Promo quick clone button for repeats.
+
+716. Exclude promos from staff discounts.
+
+717. Store promo notes for reason.
+
+718. Show active promos on checkout reminders.
+
+719. Promo approval required for high discounts.
+
+720. Promo schedule export as CSV.
+
+721. Simple API-like local import/export hooks (manual files).
+
+722. Local webhook simulation file generator (for dev).
+
+723. Developer mode with mock data endpoints (local).
+
+724. JSON schema for products/customers export.
+
+725. JSON import validation with error report.
+
+726. Data consistency checker before import.
+
+727. Map CSV columns to fields on import.
+
+728. Import preview step to confirm mapping.
+
+729. Import rollback ability if errors.
+
+730. Import duplicates handling options.
+
+731. Export selection filter before export.
+
+732. Export encryption passphrase option (simple).
+
+733. Save export presets for frequent tasks.
+
+734. Scheduled export generator (manual run).
+
+735. Export size warning for large datasets.
+
+736. Chunked export option for large data sets.
+
+737. Import history logs for audit.
+
+738. Export manifest file describing contents.
+
+739. Import/Export compatibility notes in UI.
+
+740. Sample CSV templates downloadable from settings.
+
+741. In-app checklist for daily opening.
+
+742. Closing checklist for end of day.
+
+743. Store notes board visible to staff.
+
+744. Task assignment for staff inside POS.
+
+745. Quick incident report form (local).
+
+746. Maintenance mode toggle for updates.
+
+747. Emergency contact list stored locally.
+
+748. On-call schedule notes for manager.
+
+749. Scheduled maintenance reminder.
+
+750. Auto-hide sensitive data during screen share mode.
+
+751. Simple loyalty email/SMS template downloader (manual).
+
+752. SMS list export for manual sending.
+
+753. Coupon list export for manual distribution.
+
+754. Birthday list export for manual outreach.
+
+755. Print mailing labels from customer addresses (CSV).
+
+756. Save marketing notes per customer (local).
+
+757. Manual campaign result tracking in POS.
+
+758. Mark customers contacted date field.
+
+759. Campaign idea draft area in app.
+
+760. Manual import of external campaign response list.
+
+761. Offer printable flyers template download (local).
+
+762. Export VIP customer list for events.
+
+763. Export customers with balances for reconciliation.
+
+764. Create manual outreach reminders in app.
+
+765. Social post text generator (basic) for promotions.
+
+766. Event attendee import for in-store events.
+
+767. Track redemption of event coupons.
+
+768. Event sales summary for manual reporting.
+
+769. Manual survey results import and link to customers.
+
+770. Local list of suppliers for outreach.
+
+771. Simple A/B test framework (local): two promo variants.
+
+772. Assign orders randomly to promo variant for test.
+
+773. Track conversion per variant locally.
+
+774. Show winner after test period.
+
+775. Clone variant settings to make new test.
+
+776. Test notes field for observations.
+
+777. Limit test to specific days/hours.
+
+778. Export test results for manual analysis.
+
+779. Pause/resume test quickly.
+
+780. Multiple concurrent tests support (local).
+
+781. Auto-assign staff to tests for awareness.
+
+782. Test KPI highlight on dashboard.
+
+783. Test visibility only to admin role.
+
+784. Auto-clean test data after X days (optional).
+
+785. Tag orders that are part of test for traceability.
+
+786. Test sample size suggestion hint.
+
+787. Test period calendar integration (local).
+
+788. Test success threshold configurable.
+
+789. Test notes attached to promo config.
+
+790. Quick-archive old tests for record.
+
+791. Simple barcode label print data CSV generator.
+
+792. Price label template builder in-app.
+
+793. Batch price tag CSV export for label printer.
+
+794. Label layout presets for common printers.
+
+795. Generate shelf tags CSV with location notes.
+
+796. Print discount stickers CSV export.
+
+797. Bulk label reprint for updated prices.
+
+798. Label revision notes attached in item.
+
+799. Label template clone and edit.
+
+800. Label batch history log.
+
+801. In-app note taking per day for owner.
+
+802. Save daily highlights/observations log.
+
+803. Link notes to analytics snapshots.
+
+804. Private notes vs staff-visible notes toggle.
+
+805. Export notes as plain text.
+
+806. Pin important notes to dashboard.
+
+807. Note reminders with date/time (local).
+
+808. Archive old notes for record.
+
+809. Search notes by keyword.
+
+810. Attach one receipt link to note.
+
+811. Tag notes with categories.
+
+812. Notes per supplier/partner.
+
+813. Notes per customer for long-term context.
+
+814. Quick note button in checkout for incident.
+
+815. Notes backup included in settings export.
+
+816. Shareable note text copy button.
+
+817. Note edit history for audit.
+
+818. Note color-code by priority.
+
+819. Note visibility control per staff role.
+
+820. Auto-generate note from analytics anomaly (local).
+
+821. Visual “goal meter” for daily sales target.
+
+822. Show percentage to target in real time.
+
+823. Owner-set badges on reaching mini-targets.
+
+824. Staff goal display for motivation.
+
+825. Weekly target toggle and progress.
+
+826. Auto-reset goals each period (configurable).
+
+827. Save target history for trend analysis.
+
+828. Alert when daily target nearly met.
+
+829. Show leaderboard of days hitting targets.
+
+830. Export target achievement report.
+
+831. Target suggestions based on past weeks.
+
+832. Target vs actual variance notes.
+
+833. Target preview for next period.
+
+834. Suggest staffing changes if target missed often.
+
+835. Target aggregation across branches (local simulation).
+
+836. Show average order count required to meet target.
+
+837. Visual confetti animation on hitting target (optional).
+
+838. Owner message pop-up on target achieved.
+
+839. Auto-generate celebratory receipt footer when target hit.
+
+840. Save target presets for seasons.
+
+841. End-of-day closeout checklist export.
+
+842. Print shift totals summary (browser print).
+
+843. Export shift sales data for payroll.
+
+844. Save shift notes for next manager.
+
+845. Cash deposit log for bank runs.
+
+846. Shift-level refunds summary.
+
+847. Shift-level discounts summary.
+
+848. Shift-level voids and overrides report.
+
+849. Shift-level items sold count.
+
+850. Shift closure lock to prevent edits.
+
+851. Customer account statements export (CSV).
+
+852. Show outstanding credit per customer (if allowed).
+
+853. Record customer IOUs and repayments.
+
+854. Report customers with negative balances.
+
+855. Manual ledger adjustment with reason.
+
+856. Export ledger per customer for accountant.
+
+857. Customer invoice generator for manual email.
+
+858. Generate printable statement for customer.
+
+859. Mark invoice as paid when settled.
+
+860. Track invoice due dates in customer record.
+
+861. Overdue customer reminders list (local).
+
+862. Flag high-risk credit customers.
+
+863. Credit approval setting per staff role.
+
+864. Limit credit amount per customer role.
+
+865. Customer credit notes history.
+
+866. Link credit to supplier financing notes (local).
+
+867. Manual write-off option for bad debts.
+
+868. Record repayment plans in customer record.
+
+869. Export aged receivables in CSV.
+
+870. Customer credit alert at checkout.
+
+871. Storewide quick search for items, customers, orders.
+
+872. Save frequent searches as presets.
+
+873. Highlight search matches in list.
+
+874. Show recent searches on top.
+
+875. Search filter by date or tag.
+
+876. Fuzzy search (partial matches) for names.
+
+877. Search keyboard shortcut focus.
+
+878. Combine multiple filters in search.
+
+879. Save complex search queries for reuse.
+
+880. Export search result set to CSV.
+
+881. Search suggestion dropdown with categories.
+
+882. Search results count badge.
+
+883. Search within receipts for text match.
+
+884. Search by transaction amount range.
+
+885. Search by staff member who handled sale.
+
+886. Quick action buttons in search results.
+
+887. Search across archived items too.
+
+888. Search permissions per staff role.
+
+889. Clear search shortcut key.
+
+890. Search performance hint for large DB (local).
+
+891. Custom keyboard macro recorder (local).
+
+892. Assign macro to quick button.
+
+893. Macro for frequent combos of actions.
+
+894. Macro edit and delete.
+
+895. Import/export macros as JSON.
+
+896. Macro security (admin approval).
+
+897. Macro execution confirmation option.
+
+898. Macro run history log.
+
+899. Macro scheduling (run at startup).
+
+900. Macro access restricted per user role.
+
+901. Built-in printable cheat-sheet for cashiers.
+
+902. Training mode with simulated money.
+
+903. Demo data toggle for training.
+
+904. Practice checkout scenarios list.
+
+905. Training completion checklist saved.
+
+906. New-staff onboarding tracker in app.
+
+907. Quiz mode for staff knowledge checks.
+
+908. Training videos link placeholder (local).
+
+909. Staff certification status tag.
+
+910. Training notes per staff account.
+
+911. Show certifications on staff profile.
+
+912. Training reminders after set intervals.
+
+913. Auto-disable advanced features while in training.
+
+914. Training session export for manager.
+
+915. Training templates for new items.
+
+916. Sandbox data reset after training sessions.
+
+917. Training progress report export.
+
+918. Staff role practice scenarios.
+
+919. Generate random mock orders for practice.
+
+920. Trainer notes attachment to mock orders.
+
+921. In-app lightweight changelog for updates.
+
+922. Toggle for showing new features banner.
+
+923. Version number visible in footer.
+
+924. Update notes downloadable as text.
+
+925. Rollout notes for staff to read.
+
+926. Feature flag to enable beta features per shop.
+
+927. User feedback form inside app (local save).
+
+928. Show top requested features list (local).
+
+929. Admin marks feature requests as planned/done.
+
+930. Quick bug report modal for staff.
+
+931. Attach screenshot to bug report (local).
+
+932. Export bug reports for developer review.
+
+933. Internal improvement ideas board (local).
+
+934. Voting on ideas by staff (local).
+
+935. Show progress bar toward next major version.
+
+936. Flag deprecated features with warnings.
+
+937. In-app donation/help link (local text).
+
+938. Option to anonymize data for sharing with devs.
+
+939. Admin opt-in to share usage stats (local).
+
+940. Simple release rollback instructions download.
+
+941. Multi-branch simulation mode (local).
+
+942. Branch selector in UI for admins.
+
+943. Branch-level stock isolation option.
+
+944. Branch-level sales summary view.
+
+945. Branch-to-branch transfer request form.
+
+946. Consolidated export across branches.
+
+947. Branch permissions for staff assignments.
+
+948. Branch target goals and progress.
+
+949. Branch low-stock consolidated list.
+
+950. Branch specific promotions scheduling.
+
+951. Local printable customer loyalty card designer.
+
+952. Printout of customer balance summary for customer.
+
+953. Loyalty membership PDF for manual emailing.
+
+954. Customer gift card printable template.
+
+955. Gift receipt variant without prices.
+
+956. Manual gift card activation code field.
+
+957. Gift card balance top-up printable.
+
+958. Track gift card redemptions locally.
+
+959. Gift card expiry configuration.
+
+960. Gift card sales report export.
+
+961. “What-if” pricing simulator (local) to test price changes.
+
+962. Simulate promo impact on profit with sample data.
+
+963. Price elasticity note field for low-selling items.
+
+964. Suggest markup percentage based on cost.
+
+965. Bulk price update preview before apply.
+
+966. Price change history log per item.
+
+967. Schedule future price changes.
+
+968. Preview revenue if price increased X%.
+
+969. Compare price variants side-by-side.
+
+970. Save price presets as scenarios.
+
+971. Offline mode detection and indicator.
+
+972. Allow checkout in offline mode with local queue.
+
+973. Sync queued orders when back online (manual).
+
+974. Show unsynced order list for admin.
+
+975. Resolve conflicts manually on sync.
+
+976. Export unsynced orders as file for manual sync.
+
+977. Offline demo mode for stalls without internet.
+
+978. Local-only mode lock to prevent cloud attempts.
+
+979. Warn before opening offline mode.
+
+980. Retry sync button with progress display.
+
+981. Personalize greetings for repeat customers.
+
+982. Show loyalty achievements on screen at checkout.
+
+983. Highlight VIP customers on customer list.
+
+984. Offer exclusive promo suggestions to VIPs.
+
+985. VIP early access flag for scheduled promos.
+
+986. VIP dedicated quick buttons on POS.
+
+987. VIP spending badge shown to staff.
+
+988. VIP custom receipt footer message.
+
+989. VIP special discount apply toggle.
+
+990. VIP anniversary reward automatic suggestion.
+
+991. Master checklist export of all enabled features.
+
+992. Single-page printable feature roadmap for developers.
+
+993. Prioritized build list generator (must/have/optional).
+
+994. Feature toggle matrix per staff role exported.
+
+995. One-click backup-before-big-change reminder.
+
+996. “Safe-edit” mode for critical settings.
+
+997. Local feature usage counter for optimization.
+
+998. Generate simple README of current config (download).
+
+999. Exportable developer handover zip (data + settings).
+
+1000. In-app “finalize project” checklist and signed confirmation.
